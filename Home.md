@@ -4,5 +4,8 @@ Welcome to the proyect1-BI-regresion wiki!
 
 [Documento Etapa 1](https://github.com/BI-202510-G24/proyect1-BI-regresion/blob/main/Documento%20etapa%201.pdf)
 
+
+[Cuaderno del proyecto](https://github.com/BI-202510-G24/proyect1-BI-regresion/blob/main/proyecto1_sec4_G24_etapa1.ipynb)
+
 [Video Etapa 1](https://www.canva.com/design/DAGf2pZ7cjQ/8BA-cvnp03U7Lv8yo_HK8A/watch?utm_content=DAGf2pZ7cjQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h59e0669c87)
 
