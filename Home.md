@@ -14,7 +14,7 @@ Welcome to the proyect1-BI-regresion wiki!
 
 [Documento Etapa 2]()
 
-[Repositorio Back Proyecto](https://github.com/BI-202510-G24/proyect1-BI-regresion/blob/main/proyecto1_sec4_G24_etapa1.ipynb)
+[Repositorio Back Proyecto](https://github.com/BI-202510-G24/proyect1-BI-regresion)
 
 [Repositorio página Web font](https://github.com/BI-202510-G24/front_project1)
 
