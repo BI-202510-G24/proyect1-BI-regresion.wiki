@@ -12,10 +12,10 @@ Welcome to the proyect1-BI-regresion wiki!
 
 # Proyecto BI - Entrega 2
 
-[Documento Etapa 1]()
+[Documento Etapa 2]()
 
 
-[Cuaderno del proyecto]()
+[Repositorio página Web]()
 
-[Video Etapa 1](https://www.canva.com/design/DAGjJc5clRg/SY9-6SFgy7_NP6ESkOaj5w/watch?utm_content=DAGjJc5clRg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha0f90ad403 )
+[Video Etapa 2](https://www.canva.com/design/DAGjJc5clRg/SY9-6SFgy7_NP6ESkOaj5w/watch?utm_content=DAGjJc5clRg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha0f90ad403 )
 
