@@ -12,7 +12,7 @@ Welcome to the proyect1-BI-regresion wiki!
 
 # Proyecto BI - Entrega 2
 
-[Documento Etapa 2]()
+[Documento Etapa 2](https://github.com/BI-202510-G24/proyect1-BI-regresion/blob/main/Documento%20etapa%202.pdf)
 
 [Repositorio Back Proyecto](https://github.com/BI-202510-G24/proyect1-BI-regresion)
 
